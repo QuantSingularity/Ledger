@@ -32,6 +32,7 @@
         --teal: #4fd1ae;
         --rose: #e1667c;
         --violet: #9a9ae0;
+        --sky: #6fb3e8;
         --mono:
           "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
         --sans:
@@ -637,6 +638,9 @@
       .lang-ts .lang-dot {
         background: var(--violet);
       }
+      .lang-cs .lang-dot {
+        background: var(--sky);
+      }
       .lang-nb .lang-dot {
         background: var(--text-faint);
       }
@@ -818,7 +822,7 @@
             >GitHub ↗</a
           >
         </nav>
-        <span class="nav__tag" id="navTag">70 REPOS</span>
+        <span class="nav__tag" id="navTag">71 REPOS</span>
       </div>
     </header>
 
@@ -840,7 +844,7 @@
 
         <div class="hero__stats">
           <div class="stat">
-            <div class="stat__value">70</div>
+            <div class="stat__value">71</div>
             <div class="stat__label">Repositories</div>
           </div>
           <div class="stat">
@@ -848,7 +852,7 @@
             <div class="stat__label">Domains</div>
           </div>
           <div class="stat">
-            <div class="stat__value">6</div>
+            <div class="stat__value">7</div>
             <div class="stat__label">Languages</div>
           </div>
           <div class="stat">
@@ -966,7 +970,7 @@
             </div>
           </div>
           <div class="result-count" id="resultCount" aria-live="polite">
-            <b>70</b> / 70 repositories
+            <b>71</b> / 71 repositories
           </div>
         </div>
 
@@ -1232,6 +1236,13 @@
           url: "https://github.com/QuantSingularity/AlphaForge",
           desc: "Production-grade quantitative trading platform with portfolio management, risk analytics, execution, and event-driven backtesting",
           lang: "C++",
+          domain: "FULLSTACK.APPS",
+        },
+        {
+          name: "Ballast",
+          url: "https://github.com/QuantSingularity/Ballast",
+          desc: "Treasury and liquidity management platform with cash forecasting, FX hedging, risk analytics, and payment approval workflows",
+          lang: "C#",
           domain: "FULLSTACK.APPS",
         },
         {
@@ -1592,6 +1603,7 @@
         Java: "lang-java",
         JavaScript: "lang-js",
         TypeScript: "lang-ts",
+        "C#": "lang-cs",
         "Jupyter Notebook": "lang-nb",
       };
 
